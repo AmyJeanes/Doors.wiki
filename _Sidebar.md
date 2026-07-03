@@ -8,4 +8,5 @@ _Write an intro for this page above the generated block._
 - [[Interior Reference]]
 - [[Exterior Reference]]
 - [[Portals Reference]]
+- [[Hooks Reference]]
 <!-- END GENERATED API REFERENCE -->

@@ -73,9 +73,9 @@ Listen with `hook.Add(name, id, func)`.
 | Hook | Realm |
 |-|-|
 | [`BodygroupChanged`](https://github.com/AmyJeanes/Doors/blob/dev/lua/doors/sh_hooks.lua#L14)(`ent`: _unknown_, `bodygroup`: _unknown_, `value`: _unknown_, `...`) | Shared |
-| [`Doors-ExteriorAdded`](https://github.com/AmyJeanes/Doors/blob/dev/lua/doors/libraries/sh_entities.lua#L22)(`e`: _unknown_) | Shared |
-| [`Doors-ExteriorRemoved`](https://github.com/AmyJeanes/Doors/blob/dev/lua/doors/libraries/sh_entities.lua#L27)(`e`: _unknown_) | Shared |
-| [`Doors-InteriorAdded`](https://github.com/AmyJeanes/Doors/blob/dev/lua/doors/libraries/sh_entities.lua#L7)(`e`: _unknown_) | Shared |
-| [`Doors-InteriorRemoved`](https://github.com/AmyJeanes/Doors/blob/dev/lua/doors/libraries/sh_entities.lua#L12)(`e`: _unknown_) | Shared |
+| [`Doors-ExteriorAdded`](https://github.com/AmyJeanes/Doors/blob/dev/lua/doors/libraries/sh_entities.lua#L24)(`e`: _unknown_) | Shared |
+| [`Doors-ExteriorRemoved`](https://github.com/AmyJeanes/Doors/blob/dev/lua/doors/libraries/sh_entities.lua#L29)(`e`: _unknown_) | Shared |
+| [`Doors-InteriorAdded`](https://github.com/AmyJeanes/Doors/blob/dev/lua/doors/libraries/sh_entities.lua#L8)(`e`: _unknown_) | Shared |
+| [`Doors-InteriorRemoved`](https://github.com/AmyJeanes/Doors/blob/dev/lua/doors/libraries/sh_entities.lua#L13)(`e`: _unknown_) | Shared |
 | [`SkinChanged`](https://github.com/AmyJeanes/Doors/blob/dev/lua/doors/sh_hooks.lua#L8)(`ent`: _unknown_, `i`: _unknown_, `...`) | Shared |
 <!-- END GENERATED API REFERENCE -->

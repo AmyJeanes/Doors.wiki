@@ -23,6 +23,6 @@ Used in [`gmod_door_interior`](Interior-Reference#gmod_door_interior).
 
 | Function | Description |
 |-|-|
-| [`gmod_door_exterior:PlayerEnter`](https://github.com/AmyJeanes/Doors/blob/dev/lua/entities/gmod_door_exterior/modules/sh_players.lua#L32)(`ply`: [`Player`](https://wiki.facepunch.com/gmod/Player), `notp`: `boolean?`) | - |
-| [`gmod_door_exterior:PlayerExit`](https://github.com/AmyJeanes/Doors/blob/dev/lua/entities/gmod_door_exterior/modules/sh_players.lua#L75)(`ply`: [`Player`](https://wiki.facepunch.com/gmod/Player), `forced`: `boolean?`, `notp`: `boolean?`) | - |
+| [`ENT:PlayerEnter`](https://github.com/AmyJeanes/Doors/blob/dev/lua/entities/gmod_door_exterior/modules/sh_players.lua#L32)(`ply`: [`Player`](https://wiki.facepunch.com/gmod/Player), `notp`: `boolean?`) | - |
+| [`ENT:PlayerExit`](https://github.com/AmyJeanes/Doors/blob/dev/lua/entities/gmod_door_exterior/modules/sh_players.lua#L75)(`ply`: [`Player`](https://wiki.facepunch.com/gmod/Player), `forced`: `boolean?`, `notp`: `boolean?`) | - |
 <!-- END GENERATED API REFERENCE -->

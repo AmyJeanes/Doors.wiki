@@ -27,6 +27,6 @@ Used in [`gmod_door_exterior`](Exterior-Reference#gmod_door_exterior).
 
 | Function | Description |
 |-|-|
-| [`gmod_door_interior:LocalPlayerInside`](https://github.com/AmyJeanes/Doors/blob/dev/lua/entities/gmod_door_interior/modules/sh_handleplayers.lua#L196)() -> `boolean` | - |
-| [`gmod_door_interior:PositionInside`](https://github.com/AmyJeanes/Doors/blob/dev/lua/entities/gmod_door_interior/modules/sh_handleplayers.lua#L6)(`pos`: [`Vector`](https://wiki.facepunch.com/gmod/Vector)) -> `boolean` | - |
+| [`ENT:LocalPlayerInside`](https://github.com/AmyJeanes/Doors/blob/dev/lua/entities/gmod_door_interior/modules/sh_handleplayers.lua#L196)() -> `boolean` | - |
+| [`ENT:PositionInside`](https://github.com/AmyJeanes/Doors/blob/dev/lua/entities/gmod_door_interior/modules/sh_handleplayers.lua#L6)(`pos`: [`Vector`](https://wiki.facepunch.com/gmod/Vector)) -> `boolean` | - |
 <!-- END GENERATED API REFERENCE -->

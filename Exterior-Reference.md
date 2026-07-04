@@ -23,6 +23,11 @@ Used in [`gmod_door_interior`](Interior-Reference#gmod_door_interior).
 
 | Function | Description |
 |-|-|
-| [`ENT:PlayerEnter`](https://github.com/AmyJeanes/Doors/blob/dev/lua/entities/gmod_door_exterior/modules/sh_players.lua#L32)(`ply`: [`Player`](https://wiki.facepunch.com/gmod/Player), `notp`: `boolean?`) | - |
-| [`ENT:PlayerExit`](https://github.com/AmyJeanes/Doors/blob/dev/lua/entities/gmod_door_exterior/modules/sh_players.lua#L75)(`ply`: [`Player`](https://wiki.facepunch.com/gmod/Player), `forced`: `boolean?`, `notp`: `boolean?`) | - |
+| [`ENT:AddHook`](https://github.com/AmyJeanes/Doors/blob/dev/lua/entities/gmod_door_exterior/shared.lua#L24)(`name`: _unknown_, `id`: _unknown_, `func`: `fun(self: `[`gmod_door_exterior`](#gmod_door_exterior)`, ...) -> any`) | - |
+| [`ENT:CallHook`](https://github.com/AmyJeanes/Doors/blob/dev/lua/entities/gmod_door_exterior/shared.lua#L39)(`name`: _unknown_, `...`: _unknown_) -> `(nil,nil,nil,nil,nil,nil)` | - |
+| [`ENT:LoadFolder`](https://github.com/AmyJeanes/Doors/blob/dev/lua/entities/gmod_door_exterior/shared.lua#L51)(`folder`: _unknown_, `addonly`: _unknown_, `noprefix`: _unknown_) | - |
+| [`ENT:PlayerEnter`](https://github.com/AmyJeanes/Doors/blob/dev/lua/entities/gmod_door_exterior/modules/sh_players.lua#L33)(`ply`: [`Player`](https://wiki.facepunch.com/gmod/Player), `notp`: `boolean?`) | - |
+| [`ENT:PlayerExit`](https://github.com/AmyJeanes/Doors/blob/dev/lua/entities/gmod_door_exterior/modules/sh_players.lua#L76)(`ply`: [`Player`](https://wiki.facepunch.com/gmod/Player), `forced`: `boolean?`, `notp`: `boolean?`) | - |
+| [`ENT:RemoveHook`](https://github.com/AmyJeanes/Doors/blob/dev/lua/entities/gmod_door_exterior/shared.lua#L32)(`name`: _unknown_, `id`: _unknown_) | - |
+| [`ENT:ResolveFallbackPos`](https://github.com/AmyJeanes/Doors/blob/dev/lua/entities/gmod_door_exterior/modules/sh_players.lua#L8)(`ply`: _unknown_, `exiting`: _unknown_) -> `number?` | - |
 <!-- END GENERATED API REFERENCE -->

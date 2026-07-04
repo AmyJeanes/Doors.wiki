@@ -7,6 +7,12 @@ _Write an intro for this page above the generated block._
 
 | Function | Description |
 |-|-|
+| [`Doors:AddExterior`](https://github.com/AmyJeanes/Doors/blob/dev/lua/doors/libraries/sh_entities.lua#L23)(`e`: _unknown_) | - |
 | [`Doors:AddInterior`](https://github.com/AmyJeanes/Doors/blob/dev/lua/doors/libraries/sh_entities.lua#L5)(`e`: _unknown_) | - |
-| [`Doors:GetInteriors`](https://github.com/AmyJeanes/Doors/blob/dev/lua/doors/libraries/sh_entities.lua#L16)() -> `table` | - |
+| [`Doors:GetExteriors`](https://github.com/AmyJeanes/Doors/blob/dev/lua/doors/libraries/sh_entities.lua#L35)() -> `table` | - |
+| [`Doors:GetInteriors`](https://github.com/AmyJeanes/Doors/blob/dev/lua/doors/libraries/sh_entities.lua#L17)() -> `table` | - |
+| [`Doors:LoadFolder`](https://github.com/AmyJeanes/Doors/blob/dev/lua/autorun/doors.lua#L6)(`folder`: _unknown_, `addonly`: _unknown_, `noprefix`: _unknown_) | - |
+| [`Doors:RemoveExterior`](https://github.com/AmyJeanes/Doors/blob/dev/lua/doors/libraries/sh_entities.lua#L29)(`e`: _unknown_) | - |
+| [`Doors:RemoveInterior`](https://github.com/AmyJeanes/Doors/blob/dev/lua/doors/libraries/sh_entities.lua#L11)(`e`: _unknown_) | - |
+| [`Doors:SetupOwner`](https://github.com/AmyJeanes/Doors/blob/dev/lua/doors/sh_owner.lua#L17)(`ent`: _unknown_, `ply`: _unknown_) | - |
 <!-- END GENERATED API REFERENCE -->

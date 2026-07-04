@@ -18,4 +18,11 @@ Used in [`gmod_door_interior`](Interior-Reference#gmod_door_interior).
 | `interior` | [`gmod_door_interior?`](Interior-Reference#gmod_door_interior) | No |  |
 | `Portal` | [`doors_portal_side?`](Portals-Reference#doors_portal_side) | No |  |
 | `initqueue` | `table` | Yes |  |
+
+## Methods
+
+| Function | Description |
+|-|-|
+| [`gmod_door_exterior:PlayerEnter`](https://github.com/AmyJeanes/Doors/blob/dev/lua/entities/gmod_door_exterior/modules/sh_players.lua#L32)(`ply`: [`Player`](https://wiki.facepunch.com/gmod/Player), `notp`: `boolean?`) | - |
+| [`gmod_door_exterior:PlayerExit`](https://github.com/AmyJeanes/Doors/blob/dev/lua/entities/gmod_door_exterior/modules/sh_players.lua#L75)(`ply`: [`Player`](https://wiki.facepunch.com/gmod/Player), `forced`: `boolean?`, `notp`: `boolean?`) | - |
 <!-- END GENERATED API REFERENCE -->

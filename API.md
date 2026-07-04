@@ -9,8 +9,6 @@ _Write an intro for this page above the generated block._
 - [[Exterior Reference]]
 - [[Portals Reference]]
 - [[Functions Reference]]
-- [[gmod_door_exterior]]
-- [[gmod_door_interior]]
 - [[Hooks Reference]]
 - [[ConVars Reference]]
 <!-- END GENERATED API REFERENCE -->

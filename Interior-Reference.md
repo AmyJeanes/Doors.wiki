@@ -22,4 +22,11 @@ Used in [`gmod_door_exterior`](Exterior-Reference#gmod_door_exterior).
 | `CustomPortals` | `table<string,`[`doors_custom_portal`](Portals-Reference#doors_custom_portal)`>?` | No |  |
 | `FalseWorldWindows` | `table<string,`[`doors_portal_side`](Portals-Reference#doors_portal_side)`>?` | No |  |
 | `initqueue` | `table` | Yes |  |
+
+## Methods
+
+| Function | Description |
+|-|-|
+| [`gmod_door_interior:LocalPlayerInside`](https://github.com/AmyJeanes/Doors/blob/dev/lua/entities/gmod_door_interior/modules/sh_handleplayers.lua#L196)() -> `boolean` | - |
+| [`gmod_door_interior:PositionInside`](https://github.com/AmyJeanes/Doors/blob/dev/lua/entities/gmod_door_interior/modules/sh_handleplayers.lua#L6)(`pos`: [`Vector`](https://wiki.facepunch.com/gmod/Vector)) -> `boolean` | - |
 <!-- END GENERATED API REFERENCE -->

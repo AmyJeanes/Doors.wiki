@@ -7,12 +7,12 @@ _Write an intro for this page above the generated block._
 
 | Function | Description |
 |-|-|
-| [`Doors:AddExterior`](https://github.com/AmyJeanes/Doors/blob/dev/lua/doors/libraries/sh_entities.lua#L23)(`e`: _unknown_) | - |
-| [`Doors:AddInterior`](https://github.com/AmyJeanes/Doors/blob/dev/lua/doors/libraries/sh_entities.lua#L5)(`e`: _unknown_) | - |
-| [`Doors:GetExteriors`](https://github.com/AmyJeanes/Doors/blob/dev/lua/doors/libraries/sh_entities.lua#L35)() -> `table` | - |
-| [`Doors:GetInteriors`](https://github.com/AmyJeanes/Doors/blob/dev/lua/doors/libraries/sh_entities.lua#L17)() -> `table` | - |
-| [`Doors:LoadFolder`](https://github.com/AmyJeanes/Doors/blob/dev/lua/autorun/doors.lua#L6)(`folder`: _unknown_, `addonly`: _unknown_, `noprefix`: _unknown_) | - |
-| [`Doors:RemoveExterior`](https://github.com/AmyJeanes/Doors/blob/dev/lua/doors/libraries/sh_entities.lua#L29)(`e`: _unknown_) | - |
-| [`Doors:RemoveInterior`](https://github.com/AmyJeanes/Doors/blob/dev/lua/doors/libraries/sh_entities.lua#L11)(`e`: _unknown_) | - |
-| [`Doors:SetupOwner`](https://github.com/AmyJeanes/Doors/blob/dev/lua/doors/sh_owner.lua#L17)(`ent`: _unknown_, `ply`: _unknown_) | - |
+| [`Doors:AddExterior`](https://github.com/AmyJeanes/Doors/blob/dev/lua/doors/libraries/sh_entities.lua#L28)(`e`: [`gmod_door_exterior`](Exterior-Reference#gmod_door_exterior)) | - |
+| [`Doors:AddInterior`](https://github.com/AmyJeanes/Doors/blob/dev/lua/doors/libraries/sh_entities.lua#L7)(`e`: [`gmod_door_interior`](Interior-Reference#gmod_door_interior)) | - |
+| [`Doors:GetExteriors`](https://github.com/AmyJeanes/Doors/blob/dev/lua/doors/libraries/sh_entities.lua#L41)() -> `table<`[`gmod_door_exterior`](Exterior-Reference#gmod_door_exterior)`,boolean>` | - |
+| [`Doors:GetInteriors`](https://github.com/AmyJeanes/Doors/blob/dev/lua/doors/libraries/sh_entities.lua#L20)() -> `table<`[`gmod_door_interior`](Interior-Reference#gmod_door_interior)`,boolean>` | - |
+| [`Doors:LoadFolder`](https://github.com/AmyJeanes/Doors/blob/dev/lua/autorun/doors.lua#L9)(`folder`: `string?`, `addonly`: `boolean?`, `noprefix`: `boolean?`) | - |
+| [`Doors:RemoveExterior`](https://github.com/AmyJeanes/Doors/blob/dev/lua/doors/libraries/sh_entities.lua#L35)(`e`: [`gmod_door_exterior`](Exterior-Reference#gmod_door_exterior)) | - |
+| [`Doors:RemoveInterior`](https://github.com/AmyJeanes/Doors/blob/dev/lua/doors/libraries/sh_entities.lua#L14)(`e`: [`gmod_door_interior`](Interior-Reference#gmod_door_interior)) | - |
+| [`Doors:SetupOwner`](https://github.com/AmyJeanes/Doors/blob/dev/lua/doors/sh_owner.lua#L20)(`ent`: [`Entity`](https://wiki.facepunch.com/gmod/Entity), `ply`: [`Player`](https://wiki.facepunch.com/gmod/Player)) | - |
 <!-- END GENERATED API REFERENCE -->

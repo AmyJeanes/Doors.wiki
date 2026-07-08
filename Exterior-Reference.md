@@ -24,8 +24,8 @@ Used in [`gmod_door_interior`](Interior-Reference#gmod_door_interior).
 | Function | Description |
 |-|-|
 | [`ENT:AddHook`](https://github.com/AmyJeanes/Doors/blob/dev/lua/entities/gmod_door_exterior/shared.lua#L70)(`name`: `string`, `id`: `string`, `func`: `fun(self: `[`gmod_door_exterior`](#gmod_door_exterior)`, ...) -> any?`) | - |
-| [`ENT:CallHook`](https://github.com/AmyJeanes/Doors/blob/dev/lua/entities/gmod_door_exterior/shared.lua#L88)(`name`: `string`, `...`) | - |
-| [`ENT:LoadFolder`](https://github.com/AmyJeanes/Doors/blob/dev/lua/entities/gmod_door_exterior/shared.lua#L103)(`folder`: `string`, `addonly`: `boolean?`, `noprefix`: `boolean?`) | - |
+| [`ENT:CallHook`](https://github.com/AmyJeanes/Doors/blob/dev/lua/entities/gmod_door_exterior/shared.lua#L89)(`name`: `string`, `...`) | - |
+| [`ENT:LoadFolder`](https://github.com/AmyJeanes/Doors/blob/dev/lua/entities/gmod_door_exterior/shared.lua#L104)(`folder`: `string`, `addonly`: `boolean?`, `noprefix`: `boolean?`) | - |
 | [`ENT:PlayerEnter`](https://github.com/AmyJeanes/Doors/blob/dev/lua/entities/gmod_door_exterior/modules/sh_players.lua#L35)(`ply`: [`Player`](https://wiki.facepunch.com/gmod/Player), `notp`: `boolean?`) | - |
 | [`ENT:PlayerExit`](https://github.com/AmyJeanes/Doors/blob/dev/lua/entities/gmod_door_exterior/modules/sh_players.lua#L78)(`ply`: [`Player`](https://wiki.facepunch.com/gmod/Player), `forced`: `boolean?`, `notp`: `boolean?`) | - |
 | [`ENT:RemoveHook`](https://github.com/AmyJeanes/Doors/blob/dev/lua/entities/gmod_door_exterior/shared.lua#L80)(`name`: `string`, `id`: `string`) | - |

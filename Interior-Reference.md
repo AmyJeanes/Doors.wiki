@@ -16,6 +16,8 @@ Used in [`gmod_door_exterior`](Exterior-Reference#gmod_door_exterior).
 | `props` | `table<`[`Entity`](https://wiki.facepunch.com/gmod/Entity)`,(boolean\|integer)>` | Yes |  |
 | `cordonignore` | `table<`[`Entity`](https://wiki.facepunch.com/gmod/Entity)`,boolean>` | Yes |  |
 | `cordonhidden` | `boolean?` | No |  |
+| `_rtcframe` | `integer?` | No |  |
+| `_rtc` | `boolean` | Yes |  |
 | `Model` | `string` | Yes |  |
 | `exterior` | [`gmod_door_exterior`](Exterior-Reference#gmod_door_exterior) | Yes |  |
 | `Portal` | [`doors_portal_side?`](Portals-Reference#doors_portal_side) | No |  |

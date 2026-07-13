@@ -26,8 +26,8 @@ Used in [`gmod_door_interior`](Interior-Reference#gmod_door_interior).
 | [`ENT:AddHook`](https://github.com/AmyJeanes/Doors/blob/dev/lua/entities/gmod_door_exterior/shared.lua#L71)(`name`: `string`, `id`: `string`, `func`: `fun(self: `[`gmod_door_exterior`](#gmod_door_exterior)`, ...) -> any?`) | - |
 | [`ENT:CallHook`](https://github.com/AmyJeanes/Doors/blob/dev/lua/entities/gmod_door_exterior/shared.lua#L90)(`name`: `string`, `...`) | - |
 | [`ENT:LoadFolder`](https://github.com/AmyJeanes/Doors/blob/dev/lua/entities/gmod_door_exterior/shared.lua#L105)(`folder`: `string`, `addonly`: `boolean?`, `noprefix`: `boolean?`) | - |
-| [`ENT:PlayerEnter`](https://github.com/AmyJeanes/Doors/blob/dev/lua/entities/gmod_door_exterior/modules/sh_players.lua#L35)(`ply`: [`Player`](https://wiki.facepunch.com/gmod/Player), `notp`: `boolean?`) | - |
-| [`ENT:PlayerExit`](https://github.com/AmyJeanes/Doors/blob/dev/lua/entities/gmod_door_exterior/modules/sh_players.lua#L78)(`ply`: [`Player`](https://wiki.facepunch.com/gmod/Player), `forced`: `boolean?`, `notp`: `boolean?`) | - |
+| [`ENT:PlayerEnter`](https://github.com/AmyJeanes/Doors/blob/dev/lua/entities/gmod_door_exterior/modules/sh_players.lua#L83)(`ply`: [`Player`](https://wiki.facepunch.com/gmod/Player), `notp`: `boolean?`) | - |
+| [`ENT:PlayerExit`](https://github.com/AmyJeanes/Doors/blob/dev/lua/entities/gmod_door_exterior/modules/sh_players.lua#L126)(`ply`: [`Player`](https://wiki.facepunch.com/gmod/Player), `forced`: `boolean?`, `notp`: `boolean?`) | - |
 | [`ENT:RemoveHook`](https://github.com/AmyJeanes/Doors/blob/dev/lua/entities/gmod_door_exterior/shared.lua#L81)(`name`: `string`, `id`: `string`) | - |
-| [`ENT:ResolveFallbackPos`](https://github.com/AmyJeanes/Doors/blob/dev/lua/entities/gmod_door_exterior/modules/sh_players.lua#L10)(`ply`: [`Player`](https://wiki.facepunch.com/gmod/Player), `exiting`: `boolean?`) -> [`Vector?`](https://wiki.facepunch.com/gmod/Vector) | - |
+| [`ENT:ResolveFallbackPos`](https://github.com/AmyJeanes/Doors/blob/dev/lua/entities/gmod_door_exterior/modules/sh_players.lua#L54)(`ply`: [`Player`](https://wiki.facepunch.com/gmod/Player), `exiting`: `boolean?`) -> [`Vector?`](https://wiki.facepunch.com/gmod/Vector) | - |
 <!-- END GENERATED API REFERENCE -->

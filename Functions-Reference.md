@@ -14,5 +14,5 @@ _Write an intro for this page above the generated block._
 | [`Doors:LoadFolder`](https://github.com/AmyJeanes/Doors/blob/main/lua/autorun/doors.lua#L9)(`folder`: `string?`, `addonly`: `boolean?`, `noprefix`: `boolean?`) | - |
 | [`Doors:RemoveExterior`](https://github.com/AmyJeanes/Doors/blob/main/lua/doors/libraries/sh_entities.lua#L35)(`e`: [`gmod_door_exterior`](Exterior-Reference#gmod_door_exterior)) | - |
 | [`Doors:RemoveInterior`](https://github.com/AmyJeanes/Doors/blob/main/lua/doors/libraries/sh_entities.lua#L14)(`e`: [`gmod_door_interior`](Interior-Reference#gmod_door_interior)) | - |
-| [`Doors:SetupOwner`](https://github.com/AmyJeanes/Doors/blob/main/lua/doors/sh_owner.lua#L21)(`ent`: [`Entity`](https://wiki.facepunch.com/gmod/Entity), `ply`: [`Player`](https://wiki.facepunch.com/gmod/Player)) | - |
+| [`Doors:SetupOwner`](https://github.com/AmyJeanes/Doors/blob/main/lua/doors/sh_owner.lua#L21)(`ent`: [`Entity`](https://wiki.facepunch.com/gmod/Entity), `ply`: `Player`) | - |
 <!-- END GENERATED API REFERENCE -->

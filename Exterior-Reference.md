@@ -7,7 +7,7 @@ _Write an intro for this page above the generated block._
 
 ## `gmod_door_exterior`
 
-Extends [`Entity`](https://wiki.facepunch.com/gmod/Entity), `base_wire_entity`.
+Extends [`Entity`](https://wiki.facepunch.com/gmod/Entity), `base_wire_entity`, [`base_gmodentity`](https://wiki.facepunch.com/gmod/base_gmodentity).
 
 Used in [`gmod_door_interior`](Interior-Reference#gmod_door_interior).
 
@@ -17,6 +17,7 @@ Used in [`gmod_door_interior`](Interior-Reference#gmod_door_interior).
 | `Fallback` | `table?` | No |  |
 | `interior` | [`gmod_door_interior?`](Interior-Reference#gmod_door_interior) | No |  |
 | `Portal` | [`doors_portal_side?`](Portals-Reference#doors_portal_side) | No |  |
+| `occupants` | `table<Player,boolean>` | Yes |  |
 | `initqueue` | `table` | Yes |  |
 | `_creatorsteamid` | `string?` | No |  |
 
@@ -24,11 +25,11 @@ Used in [`gmod_door_interior`](Interior-Reference#gmod_door_interior).
 
 | Function | Description |
 |-|-|
-| [`ENT:AddHook`](https://github.com/AmyJeanes/Doors/blob/main/lua/entities/gmod_door_exterior/shared.lua#L71)(`name`: `string`, `id`: `string`, `func`: `fun(self: `[`gmod_door_exterior`](#gmod_door_exterior)`, ...) -> any?`) | - |
-| [`ENT:CallHook`](https://github.com/AmyJeanes/Doors/blob/main/lua/entities/gmod_door_exterior/shared.lua#L90)(`name`: `string`, `...`) | - |
-| [`ENT:LoadFolder`](https://github.com/AmyJeanes/Doors/blob/main/lua/entities/gmod_door_exterior/shared.lua#L105)(`folder`: `string`, `addonly`: `boolean?`, `noprefix`: `boolean?`) | - |
-| [`ENT:PlayerEnter`](https://github.com/AmyJeanes/Doors/blob/main/lua/entities/gmod_door_exterior/modules/sh_players.lua#L83)(`ply`: `Player`, `notp`: `boolean?`) | - |
-| [`ENT:PlayerExit`](https://github.com/AmyJeanes/Doors/blob/main/lua/entities/gmod_door_exterior/modules/sh_players.lua#L126)(`ply`: `Player`, `forced`: `boolean?`, `notp`: `boolean?`) | - |
-| [`ENT:RemoveHook`](https://github.com/AmyJeanes/Doors/blob/main/lua/entities/gmod_door_exterior/shared.lua#L81)(`name`: `string`, `id`: `string`) | - |
-| [`ENT:ResolveFallbackPos`](https://github.com/AmyJeanes/Doors/blob/main/lua/entities/gmod_door_exterior/modules/sh_players.lua#L54)(`ply`: `Player`, `exiting`: `boolean?`) -> [`Vector?`](https://wiki.facepunch.com/gmod/Vector) | - |
+| [`ENT:AddHook`](https://github.com/AmyJeanes/Doors/blob/main/lua/entities/gmod_door_exterior/shared.lua#L72)(`name`: `string`, `id`: `string`, `func`: `fun(self: `[`gmod_door_exterior`](#gmod_door_exterior)`, ...) -> any?`) | - |
+| [`ENT:CallHook`](https://github.com/AmyJeanes/Doors/blob/main/lua/entities/gmod_door_exterior/shared.lua#L91)(`name`: `string`, `...`) | - |
+| [`ENT:LoadFolder`](https://github.com/AmyJeanes/Doors/blob/main/lua/entities/gmod_door_exterior/shared.lua#L106)(`folder`: `string`, `addonly`: `boolean?`, `noprefix`: `boolean?`) | - |
+| [`ENT:PlayerEnter`](https://github.com/AmyJeanes/Doors/blob/main/lua/entities/gmod_door_exterior/modules/sh_players.lua#L84)(`ply`: `Player`, `notp`: `boolean?`) | - |
+| [`ENT:PlayerExit`](https://github.com/AmyJeanes/Doors/blob/main/lua/entities/gmod_door_exterior/modules/sh_players.lua#L127)(`ply`: `Player`, `forced`: `boolean?`, `notp`: `boolean?`) | - |
+| [`ENT:RemoveHook`](https://github.com/AmyJeanes/Doors/blob/main/lua/entities/gmod_door_exterior/shared.lua#L82)(`name`: `string`, `id`: `string`) | - |
+| [`ENT:ResolveFallbackPos`](https://github.com/AmyJeanes/Doors/blob/main/lua/entities/gmod_door_exterior/modules/sh_players.lua#L55)(`ply`: `Player`, `exiting`: `boolean?`) -> [`Vector?`](https://wiki.facepunch.com/gmod/Vector) | - |
 <!-- END GENERATED API REFERENCE -->

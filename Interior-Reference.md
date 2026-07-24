@@ -7,7 +7,7 @@ _Write an intro for this page above the generated block._
 
 ## `gmod_door_interior`
 
-Extends [`Entity`](https://wiki.facepunch.com/gmod/Entity), `base_wire_entity`.
+Extends [`Entity`](https://wiki.facepunch.com/gmod/Entity), `base_wire_entity`, [`base_gmodentity`](https://wiki.facepunch.com/gmod/base_gmodentity).
 
 Used in [`gmod_door_exterior`](Exterior-Reference#gmod_door_exterior).
 
@@ -28,20 +28,31 @@ Used in [`gmod_door_exterior`](Exterior-Reference#gmod_door_exterior).
 | `Portal` | [`doors_portal_side?`](Portals-Reference#doors_portal_side) | No |  |
 | `CustomPortals` | `table<string,`[`doors_custom_portal`](Portals-Reference#doors_custom_portal)`>?` | No |  |
 | `FalseWorldWindows` | `table<string,`[`doors_portal_side`](Portals-Reference#doors_portal_side)`>?` | No |  |
+| `occupants` | `table<Player,boolean>` | Yes |  |
+| `portals` | [`doors_portal_pair`](#doors_portal_pair) | Yes |  |
 | `initqueue` | `table` | Yes |  |
 | `hiddenweapon` | [`Entity?`](https://wiki.facepunch.com/gmod/Entity) | No |  |
+
+## `doors_portal_pair`
+
+Used in [`gmod_door_interior`](#gmod_door_interior).
+
+| Field | Type | Required | Description |
+|-|-|-|-|
+| `exterior` | `linked_portal_door` | Yes |  |
+| `interior` | `linked_portal_door` | Yes |  |
 
 ## Methods
 
 | Function | Description |
 |-|-|
-| [`ENT:AddHook`](https://github.com/AmyJeanes/Doors/blob/main/lua/entities/gmod_door_interior/shared.lua#L74)(`name`: `string`, `id`: `string`, `func`: `fun(self: `[`gmod_door_interior`](#gmod_door_interior)`, ...) -> any?`) | - |
-| [`ENT:CallHook`](https://github.com/AmyJeanes/Doors/blob/main/lua/entities/gmod_door_interior/shared.lua#L93)(`name`: `string`, `...`) | - |
+| [`ENT:AddHook`](https://github.com/AmyJeanes/Doors/blob/main/lua/entities/gmod_door_interior/shared.lua#L79)(`name`: `string`, `id`: `string`, `func`: `fun(self: `[`gmod_door_interior`](#gmod_door_interior)`, ...) -> any?`) | - |
+| [`ENT:CallHook`](https://github.com/AmyJeanes/Doors/blob/main/lua/entities/gmod_door_interior/shared.lua#L98)(`name`: `string`, `...`) | - |
 | [`ENT:ExteriorIsNested`](https://github.com/AmyJeanes/Doors/blob/main/lua/entities/gmod_door_interior/modules/sh_handleplayers.lua#L74)() -> `boolean` | True when our own exterior is parked inside our interior (self-nested, e.g. a TARDIS landed inside itself). Crossing the interior door then keeps the player inside us instead of putting them out, so the enter/exit and predicted paths special-case it. |
 | [`ENT:IsStuck`](https://github.com/AmyJeanes/Doors/blob/main/lua/entities/gmod_door_interior/modules/sh_handleplayers.lua#L63)(`ply`: `Player`) -> `boolean` | - |
-| [`ENT:LoadFolder`](https://github.com/AmyJeanes/Doors/blob/main/lua/entities/gmod_door_interior/shared.lua#L108)(`folder`: `string`, `addonly`: `boolean?`, `noprefix`: `boolean?`) | - |
-| [`ENT:LocalPlayerInside`](https://github.com/AmyJeanes/Doors/blob/main/lua/entities/gmod_door_interior/modules/sh_handleplayers.lua#L231)() -> `boolean` | - |
+| [`ENT:LoadFolder`](https://github.com/AmyJeanes/Doors/blob/main/lua/entities/gmod_door_interior/shared.lua#L113)(`folder`: `string`, `addonly`: `boolean?`, `noprefix`: `boolean?`) | - |
+| [`ENT:LocalPlayerInside`](https://github.com/AmyJeanes/Doors/blob/main/lua/entities/gmod_door_interior/modules/sh_handleplayers.lua#L233)() -> `boolean` | - |
 | [`ENT:PositionInside`](https://github.com/AmyJeanes/Doors/blob/main/lua/entities/gmod_door_interior/modules/sh_handleplayers.lua#L13)(`pos`: [`Vector`](https://wiki.facepunch.com/gmod/Vector)) -> `boolean` | - |
-| [`ENT:RemoveHook`](https://github.com/AmyJeanes/Doors/blob/main/lua/entities/gmod_door_interior/shared.lua#L84)(`name`: `string`, `id`: `string`) | - |
-| [`ENT:ResolveSafePos`](https://github.com/AmyJeanes/Doors/blob/main/lua/entities/gmod_door_interior/modules/sh_handleplayers.lua#L83)(`ply`: `Player`, `exiting`: `boolean?`) -> [`Vector?`](https://wiki.facepunch.com/gmod/Vector) | Position only - no eye writes or hooks. Runs in the predicted unstick path on both realms (and every client resim), so it must stay pure and idempotent. |
+| [`ENT:RemoveHook`](https://github.com/AmyJeanes/Doors/blob/main/lua/entities/gmod_door_interior/shared.lua#L89)(`name`: `string`, `id`: `string`) | - |
+| [`ENT:ResolveSafePos`](https://github.com/AmyJeanes/Doors/blob/main/lua/entities/gmod_door_interior/modules/sh_handleplayers.lua#L84)(`ply`: `Player`, `exiting`: `boolean?`) -> [`Vector?`](https://wiki.facepunch.com/gmod/Vector) | Position only - no eye writes or hooks. Runs in the predicted unstick path on both realms (and every client resim), so it must stay pure and idempotent. |
 <!-- END GENERATED API REFERENCE -->

@@ -8,6 +8,7 @@ _Write an intro for this page above the generated block._
 - [[Interior Reference]]
 - [[Exterior Reference]]
 - [[Portals Reference]]
+- [[Sound Reference]]
 - [[Functions Reference]]
 - [[Hooks Reference]]
 - [[ConVars Reference]]

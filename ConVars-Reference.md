@@ -24,5 +24,5 @@ _Developer-facing debug convars and commands._
 
 | Command | Realm | Description |
 |-|-|-|
-| [`doors_debug_sound`](https://github.com/AmyJeanes/Doors/blob/main/lua/doors/libraries/sound/cl_debug.lua#L667) | Client | - |
+| [`doors_debug_sound`](https://github.com/AmyJeanes/Doors/blob/main/lua/doors/libraries/sound/cl_debug.lua#L665) | Client | - |
 <!-- END GENERATED API REFERENCE -->

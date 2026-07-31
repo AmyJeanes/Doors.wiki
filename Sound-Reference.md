@@ -29,11 +29,11 @@ _Write an intro for this page above the generated block._
 
 | Function | Description |
 |-|-|
-| [`doors_managed_sound:FadeOut`](https://github.com/AmyJeanes/Doors/blob/main/lua/doors/libraries/sound/cl_channel.lua#L217)(`time`: `number`) | - |
-| [`doors_managed_sound:IsAlive`](https://github.com/AmyJeanes/Doors/blob/main/lua/doors/libraries/sound/cl_channel.lua#L187)() -> `boolean` | - |
-| [`doors_managed_sound:IsPlaying`](https://github.com/AmyJeanes/Doors/blob/main/lua/doors/libraries/sound/cl_channel.lua#L179)() -> `boolean` | - |
-| [`doors_managed_sound:IsValid`](https://github.com/AmyJeanes/Doors/blob/main/lua/doors/libraries/sound/cl_channel.lua#L173)() -> `boolean` | - |
-| [`doors_managed_sound:SetPitch`](https://github.com/AmyJeanes/Doors/blob/main/lua/doors/libraries/sound/cl_channel.lua#L228)(`pitch`: `number`, `ease`: `number?`) | - |
-| [`doors_managed_sound:SetVolume`](https://github.com/AmyJeanes/Doors/blob/main/lua/doors/libraries/sound/cl_channel.lua#L198)(`volume`: `number`, `time`: `number?`) | - |
-| [`doors_managed_sound:Stop`](https://github.com/AmyJeanes/Doors/blob/main/lua/doors/libraries/sound/cl_channel.lua#L248)() | - |
+| [`doors_managed_sound:FadeOut`](https://github.com/AmyJeanes/Doors/blob/main/lua/doors/libraries/sound/cl_channel.lua#L216)(`time`: `number`) | - |
+| [`doors_managed_sound:IsAlive`](https://github.com/AmyJeanes/Doors/blob/main/lua/doors/libraries/sound/cl_channel.lua#L186)() -> `boolean` | - |
+| [`doors_managed_sound:IsPlaying`](https://github.com/AmyJeanes/Doors/blob/main/lua/doors/libraries/sound/cl_channel.lua#L178)() -> `boolean` | - |
+| [`doors_managed_sound:IsValid`](https://github.com/AmyJeanes/Doors/blob/main/lua/doors/libraries/sound/cl_channel.lua#L172)() -> `boolean` | - |
+| [`doors_managed_sound:SetPitch`](https://github.com/AmyJeanes/Doors/blob/main/lua/doors/libraries/sound/cl_channel.lua#L227)(`pitch`: `number`, `ease`: `number?`) | - |
+| [`doors_managed_sound:SetVolume`](https://github.com/AmyJeanes/Doors/blob/main/lua/doors/libraries/sound/cl_channel.lua#L197)(`volume`: `number`, `time`: `number?`) | - |
+| [`doors_managed_sound:Stop`](https://github.com/AmyJeanes/Doors/blob/main/lua/doors/libraries/sound/cl_channel.lua#L247)() | - |
 <!-- END GENERATED API REFERENCE -->

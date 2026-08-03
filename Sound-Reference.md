@@ -24,16 +24,17 @@ _Write an intro for this page above the generated block._
 | `pin_on_jump` | `number?` | No | units/second past which a teleporting emitter leaves its tail behind |
 | `attach` | [`Entity?`](https://wiki.facepunch.com/gmod/Entity) | No | takes over as the source once it arrives within attach_dist of pos |
 | `attach_dist` | `number?` | No | arrival distance for attach |
+| `linger` | `boolean?` | No | on the owner's removal, play out from the last position instead of stopping (one-shots only) |
 
 ## Methods
 
 | Function | Description |
 |-|-|
-| [`doors_managed_sound:FadeOut`](https://github.com/AmyJeanes/Doors/blob/main/lua/doors/libraries/sound/cl_channel.lua#L216)(`time`: `number`) | - |
-| [`doors_managed_sound:IsAlive`](https://github.com/AmyJeanes/Doors/blob/main/lua/doors/libraries/sound/cl_channel.lua#L186)() -> `boolean` | - |
-| [`doors_managed_sound:IsPlaying`](https://github.com/AmyJeanes/Doors/blob/main/lua/doors/libraries/sound/cl_channel.lua#L178)() -> `boolean` | - |
-| [`doors_managed_sound:IsValid`](https://github.com/AmyJeanes/Doors/blob/main/lua/doors/libraries/sound/cl_channel.lua#L172)() -> `boolean` | - |
-| [`doors_managed_sound:SetPitch`](https://github.com/AmyJeanes/Doors/blob/main/lua/doors/libraries/sound/cl_channel.lua#L227)(`pitch`: `number`, `ease`: `number?`) | - |
-| [`doors_managed_sound:SetVolume`](https://github.com/AmyJeanes/Doors/blob/main/lua/doors/libraries/sound/cl_channel.lua#L197)(`volume`: `number`, `time`: `number?`) | - |
-| [`doors_managed_sound:Stop`](https://github.com/AmyJeanes/Doors/blob/main/lua/doors/libraries/sound/cl_channel.lua#L247)() | - |
+| [`doors_managed_sound:FadeOut`](https://github.com/AmyJeanes/Doors/blob/main/lua/doors/libraries/sound/cl_channel.lua#L217)(`time`: `number`) | - |
+| [`doors_managed_sound:IsAlive`](https://github.com/AmyJeanes/Doors/blob/main/lua/doors/libraries/sound/cl_channel.lua#L187)() -> `boolean` | - |
+| [`doors_managed_sound:IsPlaying`](https://github.com/AmyJeanes/Doors/blob/main/lua/doors/libraries/sound/cl_channel.lua#L179)() -> `boolean` | - |
+| [`doors_managed_sound:IsValid`](https://github.com/AmyJeanes/Doors/blob/main/lua/doors/libraries/sound/cl_channel.lua#L173)() -> `boolean` | - |
+| [`doors_managed_sound:SetPitch`](https://github.com/AmyJeanes/Doors/blob/main/lua/doors/libraries/sound/cl_channel.lua#L228)(`pitch`: `number`, `ease`: `number?`) | - |
+| [`doors_managed_sound:SetVolume`](https://github.com/AmyJeanes/Doors/blob/main/lua/doors/libraries/sound/cl_channel.lua#L198)(`volume`: `number`, `time`: `number?`) | - |
+| [`doors_managed_sound:Stop`](https://github.com/AmyJeanes/Doors/blob/main/lua/doors/libraries/sound/cl_channel.lua#L248)() | - |
 <!-- END GENERATED API REFERENCE -->

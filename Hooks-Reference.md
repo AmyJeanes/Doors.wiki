@@ -24,7 +24,7 @@ Listen with `ENT:AddHook(name, id, func)`.
 | [`Initialize`](https://github.com/AmyJeanes/Doors/blob/main/lua/entities/gmod_door_exterior/cl_init.lua#L37)() | Shared | [`gmod_door_exterior`](Exterior-Reference#gmod_door_exterior) / [`gmod_door_interior`](Interior-Reference#gmod_door_interior) / `Initialize()` |
 | [`InteriorReady`](https://github.com/AmyJeanes/Doors/blob/main/lua/entities/gmod_door_exterior/modules/sh_interior.lua#L109)(`self.interior`: [`gmod_door_interior`](Interior-Reference#gmod_door_interior)) | Server | [`gmod_door_exterior`](Exterior-Reference#gmod_door_exterior) |
 | [`NoCollidePortal`](https://github.com/AmyJeanes/Doors/blob/main/lua/entities/gmod_door_interior/modules/sh_portals.lua#L530)(`portal`: `linked_portal_door`, `ent`: [`Entity`](https://wiki.facepunch.com/gmod/Entity)) | Shared | [`gmod_door_exterior`](Exterior-Reference#gmod_door_exterior)`\|`[`gmod_door_interior`](Interior-Reference#gmod_door_interior) |
-| [`OnRemove`](https://github.com/AmyJeanes/Doors/blob/main/lua/entities/gmod_door_exterior/shared.lua#L154)() | Shared | `OnRemove(fullUpdate:` |
+| [`OnRemove`](https://github.com/AmyJeanes/Doors/blob/main/lua/entities/gmod_door_exterior/shared.lua#L156)() | Shared | `OnRemove(fullUpdate:` |
 | [`PhysicsUpdate`](https://github.com/AmyJeanes/Doors/blob/main/lua/entities/gmod_door_exterior/init.lua#L91)(`ph`: `PhysObj`) | Server | `PhysicsUpdate(ph:` |
 | [`PlayerEnter`](https://github.com/AmyJeanes/Doors/blob/main/lua/entities/gmod_door_exterior/modules/sh_players.lua#L117)(`ply`: `Player`, `notp`: `boolean?`) | Server | `PlayerEnter(ply:` / [`gmod_door_interior`](Interior-Reference#gmod_door_interior) / [`gmod_door_exterior`](Exterior-Reference#gmod_door_exterior) |
 | [`PlayerEnter`](https://github.com/AmyJeanes/Doors/blob/main/lua/entities/gmod_door_exterior/modules/sh_players.lua#L237)(`ply`: `Player`) | Client | `PlayerEnter(ply:` / [`gmod_door_interior`](Interior-Reference#gmod_door_interior) / [`gmod_door_exterior`](Exterior-Reference#gmod_door_exterior) |
@@ -47,7 +47,7 @@ Listen with `ENT:AddHook(name, id, func)`.
 | [`PreDrawPortal`](https://github.com/AmyJeanes/Doors/blob/main/lua/entities/gmod_door_interior/modules/sh_portals.lua#L423)(`portal`: `linked_portal_door`) | Client | [`gmod_door_exterior`](Exterior-Reference#gmod_door_exterior)`\|`[`gmod_door_interior`](Interior-Reference#gmod_door_interior) |
 | [`PreDrawTranslucentRenderables`](https://github.com/AmyJeanes/Doors/blob/main/lua/doors/sh_hooks.lua#L42)() | Client | [`gmod_door_interior`](Interior-Reference#gmod_door_interior) |
 | [`PreInitialize`](https://github.com/AmyJeanes/Doors/blob/main/lua/entities/gmod_door_exterior/modules/sh_interior.lua#L129)() | Server | [`gmod_door_interior`](Interior-Reference#gmod_door_interior) |
-| [`PreOnRemove`](https://github.com/AmyJeanes/Doors/blob/main/lua/entities/gmod_door_exterior/shared.lua#L150)() | Shared | `OnRemove(fullUpdate:` / [`gmod_door_interior`](Interior-Reference#gmod_door_interior) |
+| [`PreOnRemove`](https://github.com/AmyJeanes/Doors/blob/main/lua/entities/gmod_door_exterior/shared.lua#L152)() | Shared | `OnRemove(fullUpdate:` / [`gmod_door_interior`](Interior-Reference#gmod_door_interior) |
 | [`PreRenderPortal`](https://github.com/AmyJeanes/Doors/blob/main/lua/entities/gmod_door_interior/modules/sh_portals.lua#L442)(`portal`: `linked_portal_door`, `depth`: `number`) | Client | [`gmod_door_exterior`](Exterior-Reference#gmod_door_exterior)`\|`[`gmod_door_interior`](Interior-Reference#gmod_door_interior) |
 | [`SetupOwner`](https://github.com/AmyJeanes/Doors/blob/main/lua/doors/sh_owner.lua#L35)(`ply`: [`NULL`](https://wiki.facepunch.com/gmod/NULL)`\|Player`) | Shared | [`gmod_door_exterior`](Exterior-Reference#gmod_door_exterior)`\|`[`gmod_door_interior`](Interior-Reference#gmod_door_interior) |
 | [`SetupPosition`](https://github.com/AmyJeanes/Doors/blob/main/lua/entities/gmod_door_exterior/modules/sh_interior.lua#L96)(`res`: `any`) | Server | [`gmod_door_interior`](Interior-Reference#gmod_door_interior) |
@@ -68,7 +68,7 @@ Listen with `ENT:AddHook(name, id, func)`.
 | [`StuckFilter`](https://github.com/AmyJeanes/Doors/blob/main/lua/entities/gmod_door_interior/modules/sh_handleplayers.lua#L51)() | Shared | `GetStuckTrace(ply:` |
 | [`Think`](https://github.com/AmyJeanes/Doors/blob/main/lua/entities/gmod_door_exterior/cl_init.lua#L53)(`FrameTime()`: `number`) | Shared | `Think()` |
 | [`TraceFilterPortal`](https://github.com/AmyJeanes/Doors/blob/main/lua/entities/gmod_door_interior/modules/sh_portals.lua#L510)(`portal`: `linked_portal_door`) | Shared | [`gmod_door_exterior`](Exterior-Reference#gmod_door_exterior)`\|`[`gmod_door_interior`](Interior-Reference#gmod_door_interior) |
-| [`Use`](https://github.com/AmyJeanes/Doors/blob/main/lua/entities/gmod_door_exterior/shared.lua#L142)(`a`: [`Entity`](https://wiki.facepunch.com/gmod/Entity), `c`: [`Entity`](https://wiki.facepunch.com/gmod/Entity)) | Shared | `Use(a:` |
+| [`Use`](https://github.com/AmyJeanes/Doors/blob/main/lua/entities/gmod_door_exterior/shared.lua#L144)(`a`: [`Entity`](https://wiki.facepunch.com/gmod/Entity), `c`: [`Entity`](https://wiki.facepunch.com/gmod/Entity)) | Shared | `Use(a:` |
 
 ## Gamemode hooks
 

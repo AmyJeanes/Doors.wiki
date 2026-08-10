@@ -25,6 +25,8 @@ _Write an intro for this page above the generated block._
 | `attach` | [`Entity?`](https://wiki.facepunch.com/gmod/Entity) | No | takes over as the source once it arrives within attach_dist of pos |
 | `attach_dist` | `number?` | No | arrival distance for attach |
 | `linger` | `boolean?` | No | on the owner's removal, play out from the last position instead of stopping (one-shots only) |
+| `seek` | `number?` | No | start this many seconds into the file (managed sounds only) |
+| `fade_in` | `number?` | No | ramp up from silence to the target volume over this many seconds (managed sounds only) |
 
 ## Methods
 

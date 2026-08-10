@@ -13,9 +13,9 @@ _Write an intro for this page above the generated block._
 | [`Doors:GetExteriors`](https://github.com/AmyJeanes/Doors/blob/main/lua/doors/libraries/sh_entities.lua#L41)() -> `table<`[`gmod_door_exterior`](Exterior-Reference#gmod_door_exterior)`,boolean>` | - |
 | [`Doors:GetInteriors`](https://github.com/AmyJeanes/Doors/blob/main/lua/doors/libraries/sh_entities.lua#L20)() -> `table<`[`gmod_door_interior`](Interior-Reference#gmod_door_interior)`,boolean>` | - |
 | [`Doors:LoadFolder`](https://github.com/AmyJeanes/Doors/blob/main/lua/autorun/doors.lua#L9)(`folder`: `string?`, `addonly`: `boolean?`, `noprefix`: `boolean?`) | - |
-| [`Doors:PlaySound`](https://github.com/AmyJeanes/Doors/blob/main/lua/doors/libraries/sound/sh_api.lua#L74)(`opts`: [`doors_sound_opts`](Sound-Reference#doors_sound_opts)) -> [`doors_managed_sound?`](Sound-Reference) | - |
+| [`Doors:PlaySound`](https://github.com/AmyJeanes/Doors/blob/main/lua/doors/libraries/sound/sh_api.lua#L80)(`opts`: [`doors_sound_opts`](Sound-Reference#doors_sound_opts)) -> [`doors_managed_sound?`](Sound-Reference) | - |
 | [`Doors:RemoveExterior`](https://github.com/AmyJeanes/Doors/blob/main/lua/doors/libraries/sh_entities.lua#L35)(`e`: [`gmod_door_exterior`](Exterior-Reference#gmod_door_exterior)) | - |
 | [`Doors:RemoveInterior`](https://github.com/AmyJeanes/Doors/blob/main/lua/doors/libraries/sh_entities.lua#L14)(`e`: [`gmod_door_interior`](Interior-Reference#gmod_door_interior)) | - |
 | [`Doors:SetupOwner`](https://github.com/AmyJeanes/Doors/blob/main/lua/doors/sh_owner.lua#L21)(`ent`: [`Entity`](https://wiki.facepunch.com/gmod/Entity), `ply`: `Player`) | - |
-| [`Doors:StopSounds`](https://github.com/AmyJeanes/Doors/blob/main/lua/doors/libraries/sound/sh_api.lua#L91)(`owner`: [`Entity`](https://wiki.facepunch.com/gmod/Entity), `tag`: `string?`) | - |
+| [`Doors:StopSounds`](https://github.com/AmyJeanes/Doors/blob/main/lua/doors/libraries/sound/sh_api.lua#L97)(`owner`: [`Entity`](https://wiki.facepunch.com/gmod/Entity), `tag`: `string?`) | - |
 <!-- END GENERATED API REFERENCE -->

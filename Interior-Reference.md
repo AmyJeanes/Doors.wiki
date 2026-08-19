@@ -41,8 +41,8 @@ Used in [`gmod_door_interior`](#gmod_door_interior).
 
 | Field | Type | Required | Description |
 |-|-|-|-|
-| `exterior` | `linked_portal_door` | Yes |  |
-| `interior` | `linked_portal_door` | Yes |  |
+| `exterior` | `linked_portal_door?` | No |  |
+| `interior` | `linked_portal_door?` | No |  |
 
 ## Methods
 

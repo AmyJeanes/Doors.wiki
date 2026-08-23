@@ -13,31 +13,43 @@ Used in [`gmod_door_interior`](Interior-Reference#gmod_door_interior).
 
 | Field | Type | Required | Description |
 |-|-|-|-|
+| `insideof` | [`gmod_door_interior?`](Interior-Reference#gmod_door_interior) | No | interior this shell is parked inside, when it is nested in one |
+| `NPCsTargetExterior` | `boolean?` | No | NPCs will target this exterior if they see players go inside it |
+| `NPCHeatCooloff` | `number?` | No | seconds the pursuit stays hot after all contact is lost before forgetting (default 25) |
+| `targeting_npcs` | `table<NPC,npc_heat_entry>` | Yes |  |
+| `heat_deadline` | `number?` | No |  |
+| `next_heat_tick` | `number?` | No |  |
 | `Model` | `string` | Yes |  |
 | `Fallback` | `table?` | No |  |
 | `interior` | [`gmod_door_interior?`](Interior-Reference#gmod_door_interior) | No |  |
-| `insideof` | [`gmod_door_interior?`](Interior-Reference#gmod_door_interior) | No | interior this shell is parked inside, when it is nested in one |
 | `Portal` | [`doors_portal_side?`](Portals-Reference#doors_portal_side) | No |  |
 | `doorway` | [`doors_portal_side?`](Portals-Reference#doors_portal_side) | No | geometry-only copy, networked to the client at player init |
 | `occupants` | `table<Player,boolean>` | Yes |  |
 | `initqueue` | `table` | Yes |  |
 | `_creatorsteamid` | `string?` | No |  |
-| `targeting_npcs` | `table<NPC,true>` | Yes |  |
-| `NPCsTargetExterior` | `boolean?` | No | NPCs will target this exterior if they see players go inside it |
 
 ## Methods
 
 | Function | Description |
 |-|-|
-| [`ENT:AddHook`](https://github.com/AmyJeanes/Doors/blob/main/lua/entities/gmod_door_exterior/shared.lua#L77)(`name`: `string`, `id`: `string`, `func`: `fun(self: `[`gmod_door_exterior`](#gmod_door_exterior)`, ...) -> any?`) | - |
-| [`ENT:CallHook`](https://github.com/AmyJeanes/Doors/blob/main/lua/entities/gmod_door_exterior/shared.lua#L96)(`name`: `string`, `...`) | - |
-| [`ENT:ClearNPCTargeting`](https://github.com/AmyJeanes/Doors/blob/main/lua/entities/gmod_door_exterior/modules/sv_npcbehaviour.lua#L76)() | - |
+| [`ENT:AddHook`](https://github.com/AmyJeanes/Doors/blob/main/lua/entities/gmod_door_exterior/shared.lua#L74)(`name`: `string`, `id`: `string`, `func`: `fun(self: `[`gmod_door_exterior`](#gmod_door_exterior)`, ...) -> any?`) | - |
+| [`ENT:CallHook`](https://github.com/AmyJeanes/Doors/blob/main/lua/entities/gmod_door_exterior/shared.lua#L93)(`name`: `string`, `...`) | - |
+| [`ENT:ClearNPCTargeting`](https://github.com/AmyJeanes/Doors/blob/main/lua/entities/gmod_door_exterior/modules/sh_npcbehaviour.lua#L134)() | - |
 | [`ENT:GetCrossBoundaryVolume`](https://github.com/AmyJeanes/Doors/blob/main/lua/entities/gmod_door_exterior/modules/sh_doors.lua#L25)() -> `number` | - |
 | [`ENT:GetDoorOpenness`](https://github.com/AmyJeanes/Doors/blob/main/lua/entities/gmod_door_exterior/modules/sh_doors.lua#L19)() -> `number` | - |
 | [`ENT:GetDoorway`](https://github.com/AmyJeanes/Doors/blob/main/lua/entities/gmod_door_exterior/modules/sh_doors.lua#L13)() -> [`doors_portal_side?`](Portals-Reference#doors_portal_side) | - |
-| [`ENT:LoadFolder`](https://github.com/AmyJeanes/Doors/blob/main/lua/entities/gmod_door_exterior/shared.lua#L111)(`folder`: `string`, `addonly`: `boolean?`, `noprefix`: `boolean?`) | - |
+| [`ENT:GetNPCCooloffDuration`](https://github.com/AmyJeanes/Doors/blob/main/lua/entities/gmod_door_exterior/modules/sh_npcbehaviour.lua#L62)() -> `number` | Number of seconds the pursuit stays hot after all contact is lost before forgetting |
+| [`ENT:GetNPCCooloffEnd`](https://github.com/AmyJeanes/Doors/blob/main/lua/entities/gmod_door_exterior/modules/sh_npcbehaviour.lua#L55)() -> `number` | CurTime() at which the cool-off ends. 0 when held or not hot |
+| [`ENT:GetNPCPursuerCount`](https://github.com/AmyJeanes/Doors/blob/main/lua/entities/gmod_door_exterior/modules/sh_npcbehaviour.lua#L34)() -> `integer` | Total number of NPCs currently looking for or tracking the exterior |
+| [`ENT:GetNPCTrackingCount`](https://github.com/AmyJeanes/Doors/blob/main/lua/entities/gmod_door_exterior/modules/sh_npcbehaviour.lua#L41)() -> `integer` | Total number of NPCs currently tracking the exterior, not just looking for it |
+| [`ENT:HideFromNPCs`](https://github.com/AmyJeanes/Doors/blob/main/lua/entities/gmod_door_exterior/modules/sh_npcbehaviour.lua#L146)() | Force all NPCs to "lose" the exterior and stop pursuing it, but grudges still remain until the cooloff expires Useful for when NPCs can see the exterior, but shouldn't care about it e.g. invisible etc |
+| [`ENT:IsHotToNPCs`](https://github.com/AmyJeanes/Doors/blob/main/lua/entities/gmod_door_exterior/modules/sh_npcbehaviour.lua#L27)() -> `boolean` | True if any NPC is currently looking for or tracking the exterior |
+| [`ENT:IsNPCTrackHeld`](https://github.com/AmyJeanes/Doors/blob/main/lua/entities/gmod_door_exterior/modules/sh_npcbehaviour.lua#L48)() -> `boolean` | True while at least one NPC is currently tracking the exterior |
+| [`ENT:LoadFolder`](https://github.com/AmyJeanes/Doors/blob/main/lua/entities/gmod_door_exterior/shared.lua#L108)(`folder`: `string`, `addonly`: `boolean?`, `noprefix`: `boolean?`) | - |
+| [`ENT:NPCExteriorChanged`](https://github.com/AmyJeanes/Doors/blob/main/lua/entities/gmod_door_exterior/modules/sh_npcbehaviour.lua#L173)() | Drop grudges with any NPCs that can not currently see the exterior, e.g. resprayed exterior |
 | [`ENT:PlayerEnter`](https://github.com/AmyJeanes/Doors/blob/main/lua/entities/gmod_door_exterior/modules/sh_players.lua#L84)(`ply`: `Player`, `notp`: `boolean?`) | - |
-| [`ENT:PlayerExit`](https://github.com/AmyJeanes/Doors/blob/main/lua/entities/gmod_door_exterior/modules/sh_players.lua#L127)(`ply`: `Player`, `forced`: `boolean?`, `notp`: `boolean?`) | - |
-| [`ENT:RemoveHook`](https://github.com/AmyJeanes/Doors/blob/main/lua/entities/gmod_door_exterior/shared.lua#L87)(`name`: `string`, `id`: `string`) | - |
+| [`ENT:PlayerExit`](https://github.com/AmyJeanes/Doors/blob/main/lua/entities/gmod_door_exterior/modules/sh_players.lua#L131)(`ply`: `Player`, `forced`: `boolean?`, `notp`: `boolean?`) | - |
+| [`ENT:RemoveHook`](https://github.com/AmyJeanes/Doors/blob/main/lua/entities/gmod_door_exterior/shared.lua#L84)(`name`: `string`, `id`: `string`) | - |
 | [`ENT:ResolveFallbackPos`](https://github.com/AmyJeanes/Doors/blob/main/lua/entities/gmod_door_exterior/modules/sh_players.lua#L55)(`ply`: `Player`, `exiting`: `boolean?`) -> [`Vector?`](https://wiki.facepunch.com/gmod/Vector) | - |
+| [`ENT:RevealToNPCs`](https://github.com/AmyJeanes/Doors/blob/main/lua/entities/gmod_door_exterior/modules/sh_npcbehaviour.lua#L159)() | Re-acquire NPCs with grudges after HideFromNPCs in case they should be able to see it again e.g. no longer invisible |
 <!-- END GENERATED API REFERENCE -->

@@ -9,7 +9,7 @@ _Write an intro for this page above the generated block._
 
 | ConVar | Default | Flags | Realm | Description |
 |-|-|-|-|-|
-| [`doors_interior_tries`](https://github.com/AmyJeanes/Doors/blob/main/lua/entities/gmod_door_exterior/modules/sh_interior.lua#L3) | `10000` | `FCVAR_ARCHIVE` `FCVAR_NOTIFY` `FCVAR_REPLICATED` | Shared | Doors - How many tries to find a valid interior placement |
+| [`doors_interior_tries`](https://github.com/AmyJeanes/Doors/blob/main/lua/entities/gmod_door_exterior/modules/sh_interior.lua#L6) | `10000` | `FCVAR_ARCHIVE` `FCVAR_NOTIFY` `FCVAR_REPLICATED` | Shared | Doors - How many tries to find a valid interior placement |
 | [`doors_sound_engine`](https://github.com/AmyJeanes/Doors/blob/main/lua/doors/libraries/sound/cl_channel.lua#L16) | `0` | - | Client | Play sounds through the engine's own CSoundPatch instead of a managed channel, to compare the two |
 
 ## Console Commands
